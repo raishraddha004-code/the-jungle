@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#Main{
+    background-image: url(https://sb.ecobnb.net/app/uploads/sites/3/2022/04/copertina-1-1170x490.jpg.webp);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+}
+#Main h1{
+    display: flex;
+    position: absolute;
+    text-align: center;
+    top: 35%;
+    margin-left: 25%;
+    font-size: 100px;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#Main p{
+    position: absolute;
+    text-align: center;
+    top: 44%;
+    color:white;
+    font-size: 80px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 20%;
+}
+#Main  button{
+    position: absolute;
+    text-align: center;
+    top: 57%;
+    margin-left: 46%;
+    font-size: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 11px;
+    border-radius: 10px;
+}
